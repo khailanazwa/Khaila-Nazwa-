@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Digital Bukti Serah Terima dan Verifikasi Bantuan",
+  "description": "Aplikasi pengelolaan bukti serah terima dan verifikasi bantuan sosial secara digital untuk Admin Dinas Sosial dan Petugas Lapangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
